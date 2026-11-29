@@ -1,0 +1,345 @@
+(footprint "Harting_15220122601000"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "15220122601000")
+	(tags "Connector")
+	(property "Reference" "REF**"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(uuid "3a0cbedc-a356-47d9-8e41-6ccd88716000")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "Harting_15220122601000"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "9334a7ec-c329-4799-8b0a-e6a0ed0a36a7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" "https://b2b.harting.com/files/download/PRD/PDF_TS/1521XXXX601XXX_100227879DRW002E.pdf"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "22b1a39a-23b0-46ec-abe0-f7d85d15d2ab")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "har-flex str f 9.05mm 12p PL1"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5d498f60-4fd7-4abd-b5a8-e3a893b81d15")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Height" "9.9"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "85238b43-885a-4a12-b514-c777ae95aa74")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Part Number" "617-15220122601000"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fccc5778-fb7b-492c-af66-4dcbeb035e6a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/HARTING/15220122601000?qs=j6WHE8AsyXX4gYK1vXd5vA%3D%3D"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "820d8abd-1b15-4042-8119-48f0875ef40f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Name" "HARTING"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c4a48095-ab61-4d43-b3b6-a53645def75b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Part_Number" "15220122601000"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a5cdfe4e-eea2-4c0e-a360-170b61ff69e1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_circle
+		(center 6.825 -2.75)
+		(end 6.825 -2.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "fddc69bb-f2fa-454b-98c8-fd1db9f77e4a")
+	)
+	(fp_line
+		(start -7.35 -4.7)
+		(end 7.35 -4.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a6c08d1d-6344-4c3e-b22b-b14ef37529b4")
+	)
+	(fp_line
+		(start -7.35 4.7)
+		(end -7.35 -4.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a8dbe51e-433a-4469-bb2f-5515fc649d79")
+	)
+	(fp_line
+		(start 7.35 -4.7)
+		(end 7.35 4.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c18d25b9-01c7-4917-8df8-af9a1162ed56")
+	)
+	(fp_line
+		(start 7.35 4.7)
+		(end -7.35 4.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "dd3c7b41-2505-4410-929a-053a093193ec")
+	)
+	(fp_line
+		(start -6.35 -3.7)
+		(end 6.35 -3.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e26cb2d7-d508-4255-bd6c-e01326d66bfa")
+	)
+	(fp_line
+		(start -6.35 3.7)
+		(end -6.35 -3.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "59e908e0-0e8f-4899-8932-282cd24a1d1c")
+	)
+	(fp_line
+		(start 6.35 -3.7)
+		(end 6.35 3.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "264b2144-b3ed-42bb-9a0c-828ef907d1d9")
+	)
+	(fp_line
+		(start 6.35 3.7)
+		(end -6.35 3.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "76cccec4-79a3-4d40-bef1-e22561aa7c59")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(uuid "f83e35ab-22af-44da-8fe7-451220402eff")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -5.385 0)
+		(size 1.55 1.55)
+		(drill 1.55)
+		(layers "*.Cu" "*.Mask")
+		(uuid "4a2f4e83-459c-45a0-85e8-c025eaff81e2")
+	)
+	(pad "" np_thru_hole circle
+		(at 5.385 0)
+		(size 1.55 1.55)
+		(drill 1.55)
+		(layers "*.Cu" "*.Mask")
+		(uuid "b7501878-c604-41ad-a642-70d47282db80")
+	)
+	(pad "13" smd rect
+		(at 5.685 -2.55)
+		(size 1.2 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "693631f4-9bd8-4434-883b-3ca1a8d78c1e")
+	)
+	(pad "14" smd rect
+		(at -5.685 -2.55)
+		(size 1.2 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "caf303e5-0bfd-4a13-ba8f-ec58a7511c6b")
+	)
+	(pad "15" smd rect
+		(at 5.685 2.55)
+		(size 1.2 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d294b9e6-357c-4506-af07-dea2f12b819f")
+	)
+	(pad "16" smd rect
+		(at -5.685 2.55)
+		(size 1.2 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d17e1763-9d8d-41a8-a63c-631f4f38b3b3")
+	)
+	(pad "A1" smd rect
+		(at 3.175 -2.75)
+		(size 0.8 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fc855f6e-0c80-4ad4-8683-bb79a783f335")
+	)
+	(pad "A2" smd rect
+		(at 1.905 -2.75)
+		(size 0.8 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b1ddc8f2-2bbb-4aa5-a490-86f6f86d659d")
+	)
+	(pad "A3" smd rect
+		(at 0.635 -2.75)
+		(size 0.8 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5a42b0aa-6afb-41ea-b267-f664fd6c36ca")
+	)
+	(pad "A4" smd rect
+		(at -0.635 -2.75)
+		(size 0.8 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ec530c53-51a4-47fb-ade4-3bb78231cb52")
+	)
+	(pad "A5" smd rect
+		(at -1.905 -2.75)
+		(size 0.8 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "05131f26-6054-443f-affd-69aa043f1224")
+	)
+	(pad "A6" smd rect
+		(at -3.175 -2.75)
+		(size 0.8 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6b01a6ec-d933-437c-99be-40c004d7d8f9")
+	)
+	(pad "B1" smd rect
+		(at 3.175 2.75)
+		(size 0.8 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a4c7ac4c-ac51-4545-beff-d5f23891c617")
+	)
+	(pad "B2" smd rect
+		(at 1.905 2.75)
+		(size 0.8 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fe7bddae-3300-4d02-9a66-e6177c151871")
+	)
+	(pad "B3" smd rect
+		(at 0.635 2.75)
+		(size 0.8 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "45ec6fb6-7d93-4a53-a679-f46f2ffc7e9c")
+	)
+	(pad "B4" smd rect
+		(at -0.635 2.75)
+		(size 0.8 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "812a0e2a-6575-4acf-92d9-0f19c48ed965")
+	)
+	(pad "B5" smd rect
+		(at -1.905 2.75)
+		(size 0.8 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "cf9cab5f-325a-4ad9-87d1-a21dbe1d5dd2")
+	)
+	(pad "B6" smd rect
+		(at -3.175 2.75)
+		(size 0.8 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "76e06d25-9cdf-46a9-83e4-14cee5895528")
+	)
+	(embedded_fonts no)
+	(model "${NTURT_KICAD_ROOT}/EP7/Libraries/3d_models/Harting_15220122601000.stp"
+		(offset
+			(xyz 0 26.95 -8.1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)
